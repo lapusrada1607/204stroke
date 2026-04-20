@@ -1,0 +1,123 @@
+﻿{"frames": {
+
+"flash0ai":
+{
+	"frame": {"x":0,"y":345,"w":276,"h":57},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":276,"h":57},
+	"sourceSize": {"w":276,"h":57}
+},
+"flash0aiAssets":
+{
+	"frame": {"x":786,"y":0,"w":204,"h":100},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":204,"h":100},
+	"sourceSize": {"w":204,"h":100}
+},
+"flash0ai_1":
+{
+	"frame": {"x":278,"y":358,"w":276,"h":57},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":276,"h":57},
+	"sourceSize": {"w":276,"h":57}
+},
+"flash0ai_10":
+{
+	"frame": {"x":556,"y":358,"w":131,"h":111},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":131,"h":111},
+	"sourceSize": {"w":131,"h":111}
+},
+"flash0ai_11":
+{
+	"frame": {"x":786,"y":102,"w":155,"h":130},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":155,"h":130},
+	"sourceSize": {"w":155,"h":130}
+},
+"flash0ai_12":
+{
+	"frame": {"x":904,"y":234,"w":108,"h":132},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":108,"h":132},
+	"sourceSize": {"w":108,"h":132}
+},
+"flash0ai_2":
+{
+	"frame": {"x":915,"y":368,"w":107,"h":112},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":107,"h":112},
+	"sourceSize": {"w":107,"h":112}
+},
+"flash0ai_3":
+{
+	"frame": {"x":689,"y":363,"w":111,"h":111},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":111,"h":111},
+	"sourceSize": {"w":111,"h":111}
+},
+"flash0ai_4":
+{
+	"frame": {"x":802,"y":368,"w":111,"h":111},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":111,"h":111},
+	"sourceSize": {"w":111,"h":111}
+},
+"flash0ai_5":
+{
+	"frame": {"x":0,"y":404,"w":111,"h":111},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":111,"h":111},
+	"sourceSize": {"w":111,"h":111}
+},
+"flash0ai_6":
+{
+	"frame": {"x":113,"y":404,"w":111,"h":111},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":111,"h":111},
+	"sourceSize": {"w":111,"h":111}
+},
+"flash0ai_7":
+{
+	"frame": {"x":0,"y":0,"w":438,"h":343},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":438,"h":343},
+	"sourceSize": {"w":438,"h":343}
+},
+"flash0ai_8":
+{
+	"frame": {"x":440,"y":0,"w":344,"h":356},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":344,"h":356},
+	"sourceSize": {"w":344,"h":356}
+},
+"flash0ai_9":
+{
+	"frame": {"x":786,"y":234,"w":116,"h":127},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":116,"h":127},
+	"sourceSize": {"w":116,"h":127}
+}},
+"meta": {
+	"app": "Adobe Animate",
+	"version": "24.0.4.28",
+	"image": "INTERCATIVE STROKE_atlas_2.png",
+	"format": "undefined",
+	"size": {"w":1024,"h":1024},
+	"scale": "1"
+}
+}
